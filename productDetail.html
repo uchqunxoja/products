@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Detail</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="p-4 md:p-10 bg-gray-50">
+
+<div class="max-w-5xl mx-auto">
+    <button onclick="goBack()" class="mb-6 flex items-center gap-2 bg-white border border-gray-300 text-gray-700 px-5 py-2 rounded-lg hover:bg-gray-100 transition shadow-sm">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
+        Orqaga qaytish
+    </button>
+
+    <div class="bg-white shadow-xl rounded-3xl overflow-hidden border border-gray-100">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 p-6 md:p-10">
+            <div class="flex items-center justify-center bg-gray-50 rounded-2xl p-4">
+                <img class="product_img w-full max-h-96 object-contain hover:scale-105 transition duration-300" src="" alt="Product Image" />
+            </div>
+
+            <div class="flex flex-col">
+                <div class="mb-4">
+                    <span class="product_brand text-sm font-bold text-blue-500 uppercase tracking-widest"></span>
+                    <h2 class="product_title text-3xl font-extrabold text-gray-900 mt-1"></h2>
+                </div>
+
+                <div class="flex items-center gap-4 mb-6">
+                    <span class="product_price text-4xl font-black text-green-600"></span>
+                    <span class="product_stock text-sm bg-orange-100 text-orange-600 px-3 py-1 rounded-full font-bold"></span>
+                </div>
+
+                <p class="product_desc text-gray-600 leading-relaxed mb-6 border-b pb-6"></p>
+
+                <div class="grid grid-cols-2 gap-4 text-sm mb-8">
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <p class="text-gray-400">Kategoriya</p>
+                        <p class="product_cat font-bold text-gray-700"></p>
+                    </div>
+                    <div class="bg-gray-50 p-3 rounded-lg">
+                        <p class="text-gray-400">Reyting</p>
+                        <p class="product_rating font-bold text-yellow-500"></p>
+                    </div>
+                </div>
+
+                <button class="w-full bg-blue-600 text-white py-4 rounded-xl font-bold hover:bg-blue-700 shadow-lg shadow-blue-200 transition">
+                    Savatga qo'shish
+                </button>
+            </div>
+        </div>
+
+        <div class="bg-gray-50 p-6 md:p-10 border-t border-gray-100">
+            <h3 class="text-xl font-bold text-gray-800 mb-6">Mijozlar fikri</h3>
+            <div class="reviews_container grid gap-4">
+                </div>
+        </div>
+    </div>
+</div>
+<div class="mt-4 space-y-2 border-t pt-4 text-sm text-gray-700">
+    <p class="discount text-red-500 font-bold"></p>
+    <p class="warranty"></p>
+    <p class="shipping"></p>
+    <p class="return_policy"></p>
+    <p class="dimensions text-gray-500 italic"></p>
+</div>
+<script src="./detalis.js"></script>
+</body>
+</html>
